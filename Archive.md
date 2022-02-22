@@ -1,0 +1,1 @@
+Copy of device model, for store decommissioned device if needed
